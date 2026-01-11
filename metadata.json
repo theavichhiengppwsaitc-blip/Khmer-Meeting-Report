@@ -1,0 +1,7 @@
+{
+  "name": "Khmer Media Report Pro",
+  "description": "Professional audio/video transcription and detailed report generator for Khmer language recordings and links using Gemini AI.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
